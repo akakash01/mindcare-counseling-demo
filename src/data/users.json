@@ -1,0 +1,76 @@
+[
+    {
+        "id": 1,
+        "username": "admin@gmail.com",
+        "password": "123456",
+        "role": "admin"
+    },
+    {
+        "id": 2,
+        "username": "counselor@gmail.com",
+        "password": "123456",
+        "role": "counslor"
+    },
+    {
+        "id": 3,
+        "username": "user@gmail.com",
+        "password": "123456",
+        "role": "user"
+    },
+    {
+        "id": "USR001",
+        "name": "Rahul Sharma",
+        "email": "rahul.sharma@example.com",
+        "clientId": "CLT1001",
+        "role": "user"
+    },
+    {
+        "id": "USR002",
+        "name": "Priya Singh",
+        "email": "priya.singh@example.com",
+        "clientId": "CLT1002",
+        "role": "user"
+    },
+    {
+        "id": "USR003",
+        "name": "Amit Verma",
+        "email": "amit.verma@example.com",
+        "clientId": "CLT1003",
+        "role": "user"
+    },
+    {
+        "id": "USR004",
+        "name": "Neha Joshi",
+        "email": "neha.joshi@example.com",
+        "clientId": "CLT1004",
+        "role": "user"
+    },
+    {
+        "id": "USR005",
+        "name": "Vikas Mehta",
+        "email": "vikas.mehta@example.com",
+        "clientId": "CLT1005",
+        "role": "user"
+    },
+    {
+        "id": "USR006",
+        "name": "Sneha Rathore",
+        "email": "sneha.rathore@example.com",
+        "clientId": "CLT1006",
+        "role": "user"
+    },
+    {
+        "id": "USR007",
+        "name": "Mohit Gupta",
+        "email": "mohit.gupta@example.com",
+        "clientId": "CLT1007",
+        "role": "user"
+    },
+    {
+        "id": "USR008",
+        "name": "Kavya Sharma",
+        "email": "kavya.sharma@example.com",
+        "clientId": "CLT1008",
+        "role": "user"
+    }
+]

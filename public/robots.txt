@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.truetalk.co.in
+
+# Sitemaps
+Sitemap: https://www.truetalk.co.in/sitemap.xml

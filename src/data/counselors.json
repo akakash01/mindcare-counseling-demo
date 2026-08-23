@@ -1,0 +1,198 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Ananya Sharma",
+        "grade": "A",
+        "speciality": "Anxiety & Stress Management",
+        "experience": 8,
+        "rating": 4.9,
+        "language": [
+            "English",
+            "Hindi"
+        ],
+        "voiceCallFee": 499,
+        "videoCallFee": 799,
+        "chatFee": 299,
+        "availability": "Mon-Sat",
+        "time": "10:00 AM - 6:00 PM",
+        "profileImage": "/counselors/ananya.jpg",
+        "about": "Expert in anxiety, stress, and emotional wellness.",
+        "verified": true
+    },
+    {
+        "id": 2,
+        "name": "Dr. Rahul Mehta",
+        "speciality": "Depression & Trauma",
+        "experience": 12,
+        "rating": 4.8,
+        "language": [
+            "English",
+            "Hindi"
+        ],
+        "voiceCallFee": 599,
+        "videoCallFee": 899,
+        "chatFee": 349,
+        "availability": "Mon-Fri",
+        "time": "9:00 AM - 5:00 PM",
+        "profileImage": "/counselors/rahul.jpg",
+        "about": "Specialist in depression recovery and trauma counselling.",
+        "verified": true
+    },
+    {
+        "id": 3,
+        "name": "Dr. Priya Kapoor",
+        "speciality": "Relationship Counselling",
+        "experience": 10,
+        "rating": 4.9,
+        "language": [
+            "English",
+            "Hindi",
+            "Punjabi"
+        ],
+        "voiceCallFee": 549,
+        "videoCallFee": 849,
+        "chatFee": 349,
+        "availability": "Tue-Sun",
+        "time": "11:00 AM - 7:00 PM",
+        "profileImage": "/counselors/priya.jpg",
+        "about": "Helping couples and families build healthy relationships.",
+        "verified": true
+    },
+    {
+        "id": 4,
+        "name": "Dr. Arjun Verma",
+        "grade": "A",
+        "speciality": "Career & Life Coaching",
+        "experience": 7,
+        "rating": 4.7,
+        "language": [
+            "English",
+            "Hindi"
+        ],
+        "voiceCallFee": 399,
+        "videoCallFee": 699,
+        "chatFee": 249,
+        "availability": "Mon-Sat",
+        "time": "2:00 PM - 8:00 PM",
+        "profileImage": "/counselors/arjun.jpg",
+        "about": "Career planning and confidence-building sessions.",
+        "verified": true
+    },
+    {
+        "id": 5,
+        "name": "Dr. Sneha Iyer",
+        "speciality": "Teen & Student Counselling",
+        "experience": 6,
+        "rating": 4.8,
+        "language": [
+            "English",
+            "Hindi",
+            "Tamil"
+        ],
+        "voiceCallFee": 449,
+        "videoCallFee": 749,
+        "chatFee": 299,
+        "availability": "Daily",
+        "time": "9:00 AM - 3:00 PM",
+        "profileImage": "/counselors/sneha.jpg",
+        "about": "Supporting students with academic and personal challenges.",
+        "verified": true
+    },
+    {
+        "id": 6,
+        "name": "Dr. Vikram Singh",
+        "speciality": "Addiction Recovery",
+        "experience": 15,
+        "rating": 4.9,
+        "language": [
+            "English",
+            "Hindi"
+        ],
+        "voiceCallFee": 699,
+        "videoCallFee": 999,
+        "chatFee": 449,
+        "availability": "Mon-Fri",
+        "time": "10:00 AM - 4:00 PM",
+        "profileImage": "/counselors/vikram.jpg",
+        "about": "Experienced in addiction recovery and behavioural therapy.",
+        "verified": true
+    },
+    {
+        "id": 7,
+        "name": "Dr. Neha Joshi",
+        "speciality": "Child Psychology",
+        "experience": 9,
+        "rating": 4.8,
+        "language": [
+            "English",
+            "Hindi"
+        ],
+        "voiceCallFee": 499,
+        "videoCallFee": 799,
+        "chatFee": 299,
+        "availability": "Tue-Sun",
+        "time": "10:00 AM - 5:00 PM",
+        "profileImage": "/counselors/neha.jpg",
+        "about": "Helping children overcome emotional and behavioural issues.",
+        "verified": true
+    },
+    {
+        "id": 8,
+        "name": "Dr. Karan Malhotra",
+        "speciality": "Marriage Counselling",
+        "experience": 11,
+        "rating": 4.9,
+        "language": [
+            "English",
+            "Hindi"
+        ],
+        "voiceCallFee": 649,
+        "videoCallFee": 949,
+        "chatFee": 399,
+        "availability": "Daily",
+        "time": "1:00 PM - 9:00 PM",
+        "profileImage": "/counselors/karan.jpg",
+        "about": "Guiding couples towards healthy communication and trust.",
+        "verified": true
+    },
+    {
+        "id": 9,
+        "name": "Dr. Meera Nair",
+        "speciality": "Sleep Disorders & Burnout",
+        "experience": 8,
+        "rating": 4.7,
+        "language": [
+            "English",
+            "Hindi",
+            "Malayalam"
+        ],
+        "voiceCallFee": 449,
+        "videoCallFee": 749,
+        "chatFee": 299,
+        "availability": "Mon-Sat",
+        "time": "8:00 AM - 2:00 PM",
+        "profileImage": "/counselors/meera.jpg",
+        "about": "Specialist in sleep improvement and workplace stress.",
+        "verified": true
+    },
+    {
+        "id": 10,
+        "name": "Dr. Rohan Patel",
+        "speciality": "Mental Health & CBT",
+        "experience": 13,
+        "rating": 5.0,
+        "language": [
+            "English",
+            "Hindi",
+            "Gujarati"
+        ],
+        "voiceCallFee": 699,
+        "videoCallFee": 999,
+        "chatFee": 449,
+        "availability": "Daily",
+        "time": "11:00 AM - 8:00 PM",
+        "profileImage": "/counselors/rohan.jpg",
+        "about": "Certified CBT therapist with extensive clinical experience.",
+        "verified": true
+    }
+]

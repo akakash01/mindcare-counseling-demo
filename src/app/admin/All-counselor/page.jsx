@@ -1,7 +1,7 @@
 'use client'
 import { useEffect, useState } from 'react';
 import { collection, getDocs, deleteDoc, doc, getDoc, query, where } from 'firebase/firestore';
-import { db, auth } from '@/config/firebase';
+import { db, auth } from '@/config/page';
 import { onAuthStateChanged } from 'firebase/auth';
 import { toast } from 'react-toastify';
 import { useRouter } from 'next/navigation';

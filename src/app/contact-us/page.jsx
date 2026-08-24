@@ -2,13 +2,11 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { FiUser, FiMail, FiMessageSquare, FiPhone } from 'react-icons/fi';
-import { useAuth } from '@/contexts/AuthContext';
 import { toast } from 'react-toastify';
 import PageLoader from '@/components/PageLoader';
 import Link from 'next/link';
 
 export default function ContactUs() {
-  const { user, userEmail } = useAuth();
   const [loading, setLoading] = useState(false)
   const [formData1, setFormData1] = useState({
     name: '',
@@ -22,45 +20,6 @@ export default function ContactUs() {
     const { name, value } = e.target;
     setFormData1((prev) => ({ ...prev, [name]: value }));
   };
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setLoading(true)
-
-    const formData = new FormData();
-
-    // Append form fields
-    Object.entries(formData1).forEach(([key, value]) => {
-      formData.append(key, value);
-    });
-
-    // ✅ Custom email flags
-    // formData.append("fromEmail", userEmail ?? formData1.email);
-    formData.append("subject", "Recived a message via conetct us ");
-    formData.append("Message", `
-        <p><strong>Name:</strong> ${formData1.name}</p>
-        <p><strong>Email:</strong> ${userEmail ?? formData1.email}</p>
-        <p><strong>Phone:</strong> ${formData1.phone}</p>
-        <p><strong>Message:</strong> ${formData1.message}</p>
-    `);
-    formData.append("sendToOfficial", "true");
-    try {
-      await fetch("/api/email", {
-        method: "POST",
-        body: formData,
-      });
-
-      setLoading(false);
-      toast.success("Message sent successfully");
-      setSubmitted(true);
-    } catch (error) {
-      toast.error("Error sending email:", error);
-    }
-
-    setFormData1({ name: '', email: '', message: '' });
-    setTimeout(() => setSubmitted(false), 3000);
-  };
-
 
   const fadeIn = {
     hidden: { opacity: 0, y: 20 },
@@ -108,7 +67,7 @@ export default function ContactUs() {
                 <span>Thank you! Your message has been sent successfully.</span>
               </motion.div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-6">
+              <form onSubmit={e => { e.preventDefault(); toast.success("Message sent successfully!"); setSubmitted(true); }} className="space-y-6">
                 <motion.div variants={fadeIn}>
                   <label className="block text-sm font-medium mb-2">
                     Name
@@ -136,7 +95,7 @@ export default function ContactUs() {
                     <input
                       type="email"
                       name="email"
-                      value={userEmail ?? formData1.email}
+                      value={formData1.email}
                       onChange={handleChange}
                       required
                       className="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition"
@@ -205,10 +164,20 @@ export default function ContactUs() {
                   <FiMail className="w-8 h-8 text-blue-600 mx-auto mb-3" />
                   <p className="text-sm text-gray-500">Email Us</p>
                   <Link
-                    href="mailto:hemang@truetalk.co.in"
+                    href="mailto:#"
                     className="mt-1 text-blue-700 hover:underline font-medium break-words"
                   >
-                    hemang@truetalk.co.in
+                    demo@gmail.com
+                  </Link>
+                </div>
+                <div className="bg-white shadow-md rounded-lg p-6 text-center border border-blue-100">
+                  <FiPhone className="w-8 h-8 text-blue-600 mx-auto mb-3" />
+                  <p className="text-sm text-gray-500">Call Us</p>
+                  <Link
+                    href="tel:#"
+                    className="mt-1 text-blue-700 hover:underline font-medium break-words"
+                  >
+                    +1 (123) 456-7890
                   </Link>
                 </div>
               </div>

@@ -112,7 +112,7 @@ What hurts is not the breakup or the distance — it’s the uncertainty. The �
 
 Letting go means accepting that you may never know if they miss you. It’s choosing peace over closure. It’s learning to love yourself enough to stop needing their answer.
 
-You’re not alone in this. Many hearts silently wonder the same. At TrueTalk, we’re here to walk with you through those unanswered nights — to listen, to understand, and to help you find peace in letting go.`,
+You’re not alone in this. Many hearts silently wonder the same. At MindCare, we’re here to walk with you through those unanswered nights — to listen, to understand, and to help you find peace in letting go.`,
     image: "/blog2.jpeg",
     date: "July 2025",
     tags: ["Lifestyle", "Habits"],

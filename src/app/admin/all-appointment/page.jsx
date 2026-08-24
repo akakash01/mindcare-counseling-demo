@@ -2,12 +2,10 @@
 
 import { useEffect, useState } from "react";
 import React from "react";
-import { collection, getDocs, getDoc, doc } from "firebase/firestore";
-import { onAuthStateChanged } from "firebase/auth";
-import { db, auth } from "@/config/firebase";
 import { toast } from "react-toastify";
 import PageLoader from "@/components/PageLoader";
 import { useRouter } from "next/navigation";
+import appointmentsData from "@/data/appointment.json";
 
 export default function AllAppointmentsPage() {
     const [appointments, setAppointments] = useState([]);
@@ -21,54 +19,34 @@ export default function AllAppointmentsPage() {
     const [accessGranted, setAccessGranted] = useState(false);
 
     useEffect(() => {
-        const unsubscribe = onAuthStateChanged(auth, async (user) => {
-            if (!user) {
-                router.replace("/login"); // Not logged in
-                return;
-            }
+        const storedUser = JSON.parse(localStorage.getItem("user"));
 
-            const email = user.email;
-            const ref = doc(db, "users", email);
-            const snap = await getDoc(ref);
-
-            if (!snap.exists()) {
-                router.replace("/");
-                return;
-            }
-
-            const data = snap.data();
-
-            // ✅ Check both role and token exist
-            if (data.role === 'admin' && data.token === 'ADMINhJ5p2LzDT8Xu3WkmNo1VFbaYPZHt0EiGgKUByrMXAe9CLvdQw' && data.atoken === 'ACCESSCq4rPdmnH9Zjk3rPQGHNMJcfVo5gTdXvsmUe21Wx7btqyAKLyCq4rPQGHNMJ') {
-                setAccessGranted(true);
-            } else {
-                router.replace("/"); // No role/token
-            }
-        });
-
-        return () => unsubscribe();
-    }, []);
-
-
-    // Fetch all appointments from Firestore
-    const fetchAppointments = async () => {
-        setLoading(true);
-        try {
-            const snapshot = await getDocs(collection(db, "appointments"));
-            const data = snapshot.docs.map((doc) => ({ id: doc.id, ...doc.data() }));
-            setAppointments(data);
-            setFiltered(data);
-        } catch (error) {
-            toast.error("Failed to fetch appointments");
-            console.error(error);
-        } finally {
-            setLoading(false);
+        // User not found
+        if (!storedUser) {
+            toast.error("User not found");
+            router.push("/");
+            return;
         }
-    };
 
-    useEffect(() => {
-        fetchAppointments();
-    }, []);
+        try {
+
+            // Check admin access
+            if (storedUser?.role === "admin") {
+                setAppointments(appointmentsData);
+                setAccessGranted(true);
+                setLoading(false);
+            } else {
+                toast.error("Not Allowed");
+                router.push("/");
+            }
+        } catch (error) {
+            console.error("Invalid user data:", error);
+
+            toast.error("Invalid user data");
+            router.push("/");
+        }
+    }, [router]);
+
 
     const [expandedId, setExpandedId] = useState(null);
 

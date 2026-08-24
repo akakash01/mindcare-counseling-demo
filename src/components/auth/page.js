@@ -8,7 +8,7 @@ import {
   doc,
   getDoc,
 } from "firebase/firestore";
-import { auth, db } from "@/config/firebase"; // adjust your path
+import { auth, db } from "@/config/page"; // adjust your path
 import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
 import { toast } from "react-toastify";
 

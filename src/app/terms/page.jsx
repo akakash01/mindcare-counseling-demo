@@ -1,119 +1,142 @@
-import Head from "next/head";
+'use client';
+import { motion } from 'framer-motion';
+import { RiMentalHealthLine, RiTeamLine, RiHandHeartLine } from 'react-icons/ri';
 
-export default function Terms() {
+export default function AboutUs() {
+  const fadeInUp = {
+    initial: { opacity: 0, y: 20 },
+    animate: { opacity: 1, y: 0 },
+  };
+
+  const stagger = {
+    animate: {
+      transition: {
+        staggerChildren: 0.1,
+      },
+    },
+  };
+
   return (
-    <>
-      <Head>
-        <title>Terms & Conditions | TrueTalk</title>
-        <meta
-          name="description"
-          content="TrueTalk - Professional Counseling Platform Terms & Conditions"
-        />
-      </Head>
-
-      <div className="max-w-3xl mx-auto px-4 py-12 text-gray-800">
-        <h1 className="text-3xl font-bold mb-6">Terms & Conditions</h1>
-
-        <p className="mb-4">
-          Welcome to TrueTalk. These terms govern your access to and use of our
-          platform. By accessing or using our services, you agree to be bound by
-          these terms.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">1. Service Nature</h2>
-        <p className="mb-4">
-          TrueTalk provides online counseling and mental well-being support. We
-          do not offer medical, psychiatric, or emergency healthcare services.
-          Counselors are not medical doctors.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">2. User Responsibilities</h2>
-        <p className="mb-4">
-          You agree to provide accurate information during registration and to
-          use the platform responsibly. Misuse of services or harassment towards
-          counselors or staff will result in account suspension.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">
-          3. Payment, Refund & Cancellation
-        </h2>
-        <p className="mb-4">
-          All payments are made in advance. Refunds are not provided for
-          completed services. For cancellations made before appointments, refund
-          eligibility depends on the specific counselor’s policy. Subscription
-          fees are non-refundable once activated.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">
-          4. Refund Policy (For Users)
-        </h2>
-        <p className="mb-2 font-semibold">TrueTalk follows a user-centric refund policy, with certain conditions:</p>
-
-        <p className="mb-2 font-semibold">Full Refund:</p>
-        <p className="mb-4">
-          If the counselor cancels the session or fails to appear, users are
-          entitled to a 100% refund or a free rescheduling.
-        </p>
-
-        <p className="mb-2 font-semibold">Partial Refund or Credit:</p>
-        <p className="mb-4">
-          If a session starts but ends prematurely due to technical failure on
-          the counselor's side, a partial refund or credit for a new session may
-          be granted.
-        </p>
-
-        <p className="mb-2 font-semibold">No Refund:</p>
-        <ul className="list-disc list-inside mb-4">
-          <li>If the user cancels a session less than 2 hours before the scheduled time.</li>
-          <li>If the user fails to join the session or misses it without valid reason.</li>
-        </ul>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">
-          5. Data Security & Privacy
-        </h2>
-        <p className="mb-4">
-          We take reasonable measures to protect your data through encryption
-          and secure storage. For detailed information, please refer to our{" "}
-          <a href="/legal-policy" className="text-blue-500 underline">
-            Privacy Policy
-          </a>
-          .
-        </p>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">6. Liability</h2>
-        <p className="mb-4">
-          TrueTalk is not liable for any mental or emotional outcomes.
-          Counseling is subjective and results vary. Users agree to use the
-          services at their own discretion and responsibility.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">7. Compliance</h2>
-        <p className="mb-4">
-          You must comply with all applicable laws of India while using this
-          platform.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">8. Changes to Terms</h2>
-        <p className="mb-4">
-          We may update these terms from time to time. Continued use of the
-          platform implies acceptance of revised terms.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-6 mb-2">9. Contact</h2>
-        <p className="mb-4">
-          For any concerns, please contact us at:
-          <br /> 📧{" "}
-          <a
-            href="mailto:hemang@truetalk.co.in"
-            className="text-blue-500 underline"
+    <div className="min-h-screen flex flex-col">
+      <main className="flex-grow container mx-auto px-4 py-8 md:py-16">
+        <div className="max-w-4xl mx-auto">
+          <motion.h1
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="text-4xl md:text-5xl font-bold text-gray-600 mb-8 text-center"
           >
-            hemang@truetalk.co.in
-          </a>
-          <br /> 📍 India
-        </p>
+            About Truetalk
+          </motion.h1>
 
-        <p className="mt-10 text-sm text-gray-500">Effective Date: July 2025</p>
-      </div>
-    </>
+          <motion.div
+            variants={stagger}
+            initial="initial"
+            animate="animate"
+            className="space-y-12"
+          >
+            {/* Your Mental Health Partner Section */}
+            <motion.section
+              variants={fadeInUp}
+              className="bg-white rounded-2xl shadow-lg p-8 md:p-10 border border-blue-100"
+            >
+              <div className="flex items-center gap-4 mb-6">
+                <RiMentalHealthLine className="w-12 h-12 text-blue-600" />
+                <h2 className="text-2xl md:text-3xl font-semibold  bg-clip-text">
+                  Your Mental Health Partner
+                </h2>
+              </div>
+              <p className="text-lg text-gray-600 leading-relaxed">
+                At Truetalk, we believe that mental well-being is just as important as physical health.
+                In today’s fast-paced world, stress, anxiety, and emotional challenges can feel
+                overwhelming—but you don’t have to face them alone.
+              </p>
+            </motion.section>
+
+            {/* What We Offer Section */}
+            <motion.section
+              variants={fadeInUp}
+              className="bg-white rounded-2xl shadow-lg p-8 md:p-10 border border-blue-100"
+            >
+              <div className="flex items-center gap-4 mb-6">
+                <RiTeamLine className="w-12 h-12 text-blue-600" />
+                <h2 className="text-2xl md:text-3xl font-semibold">
+                  What We Offer
+                </h2>
+              </div>
+
+              <p className="text-lg text-gray-600 leading-relaxed mb-8">
+                Our services are designed to offer accessible, professional, and
+                confidential support, tailored to your needs.
+              </p>
+
+              <div className="space-y-10">
+                <motion.div
+                  variants={fadeInUp}
+                  className="pl-4 border-l-4 border-blue-200"
+                >
+                  <h3 className="text-xl font-bold mb-4">
+                    1. Professional Counseling Sessions
+                  </h3>
+                  <p className="text-gray-600 mb-4">
+                    Our trained professionals provide one-on-one counseling to help you navigate life’s
+                    challenges, including stress, anxiety, relationship issues, career struggles, and personal
+                    growth.
+                  </p>
+                  <ul className="space-y-3 text-gray-600">
+                    <li className="flex items-center gap-2">
+                      <div className="w-2 h-2 bg-blue-500 rounded-full" />
+                      <strong>Confidentiality</strong> – Your privacy is our priority
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <div className="w-2 h-2 bg-blue-500 rounded-full" />
+                      <strong>Affordability</strong> – Quality support at reasonable prices
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <div className="w-2 h-2 bg-blue-500 rounded-full" />
+                      <strong>Convenience</strong> – Flexible online sessions
+                    </li>
+                  </ul>
+                </motion.div>
+
+                <motion.div
+                  variants={fadeInUp}
+                  className="pl-4 border-l-4 border-blue-200"
+                >
+                  <h3 className="text-xl font-bold mb-4">
+                    2. A Safe and Supportive Space
+                  </h3>
+                  <p className="text-gray-600">
+                    Built on trust and empathy, we provide a judgment-free environment for expert
+                    guidance or a listening ear on your journey to better mental health.
+                  </p>
+                </motion.div>
+              </div>
+            </motion.section>
+
+            {/* Our Mission Section */}
+            <motion.section
+              variants={fadeInUp}
+              className="bg-white rounded-2xl shadow-lg p-8 md:p-10 border border-blue-100 text-center"
+            >
+              <div className="flex items-center gap-4 mb-6 justify-center">
+                <RiHandHeartLine className="w-12 h-12 text-blue-600" />
+                <h2 className="text-2xl md:text-3xl font-semibold">
+                  Our Mission
+                </h2>
+              </div>
+              <p className="text-lg text-gray-600 leading-relaxed mb-4">
+                Breaking the stigma around mental health by making emotional support accessible
+                to everyone. Whether you need expert guidance or a space to express yourself,
+                Truetalk is here for you.
+              </p>
+              <p className="text-lg text-blue-600 font-medium">
+                Start your journey to a healthier mind today
+              </p>
+            </motion.section>
+          </motion.div>
+        </div>
+      </main>
+    </div>
   );
 }

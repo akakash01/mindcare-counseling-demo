@@ -12,7 +12,6 @@ import PageLoader from '@/components/PageLoader';
 
 const EntryPage = () => {
   const [user, setUser] = useState(null);
-  // const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(false);
   const router = useRouter();
 
@@ -33,7 +32,7 @@ const EntryPage = () => {
         case 'admin':
           router.push('/admin/admin-panel');
           break;
-        case 'counslor':
+        case 'counselor':
           router.push('/counselor-dashboard');
           break;
         case 'user':
@@ -72,7 +71,7 @@ const EntryPage = () => {
           </div>
 
           <p className="text-lg text-gray-600 mb-10">
-            TrueTalk is your personal mental wellness partner - offering
+            MindCare is your personal mental wellness partner - offering
             affordable one-on-one counseling and a safe, student-powered space
             to talk things out. No judgment. No labels. Just relief.
           </p>
